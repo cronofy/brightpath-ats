@@ -1,7 +1,7 @@
 # BrightPath ATS
 
 A small, fake applicant tracking system. It exists so you can try the
-[Cronofy setup plugin](https://github.com/Jessicalive/claude-plugin) against something that looks
+[Cronofy setup plugin](https://github.com/cronofy/claude-plugin) against something that looks
 like a real product, without needing a codebase of your own.
 
 Nothing here is a real Cronofy product. It's a stand-in for a customer's application.
@@ -9,13 +9,13 @@ Nothing here is a real Cronofy product. It's a stand-in for a customer's applica
 ## Try it
 
 ```bash
-git clone https://github.com/Jessicalive/brightpath-ats && cd brightpath-ats && npm install
+git clone https://github.com/cronofy/brightpath-ats && cd brightpath-ats && npm install
 ```
 
 Then start Claude Code in this folder and say **set up Cronofy**.
 
 Full instructions, including getting a sandbox:
-[TESTING.md](https://github.com/Jessicalive/claude-plugin/blob/main/TESTING.md)
+[TESTING.md](https://github.com/cronofy/claude-plugin/blob/main/TESTING.md)
 
 ## Run it
 
