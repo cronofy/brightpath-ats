@@ -1,0 +1,20 @@
+{
+  "name": "brightpath-ats",
+  "version": "0.3.1",
+  "description": "Applicant tracking for mid-market engineering teams",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "16.4.5",
+    "express": "4.19.2",
+    "undici": "6.19.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
