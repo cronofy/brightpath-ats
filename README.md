@@ -9,7 +9,9 @@ Nothing here is a real Cronofy product. It's a stand-in for a customer's applica
 ## Try it
 
 ```bash
-git clone https://github.com/cronofy/brightpath-ats && cd brightpath-ats && npm install
+git clone https://github.com/cronofy/brightpath-ats
+cd brightpath-ats
+npm install
 ```
 
 Then start Claude Code in this folder and say **set up Cronofy**.
