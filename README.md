@@ -35,10 +35,10 @@ curl -X POST localhost:3000/api/candidates/cnd_5501/advance
 
 ## The model
 
-- **Company** — one of our customers, a hiring company. Has a timezone and locale.
-- **User** — someone at that company: `recruiter`, `interviewer` or `hiring_manager`.
-- **Candidate** — someone being hired, at a `stage`.
-- **Stage** — `phone_screen`, `technical_interview`, `final_panel`. Each has a duration and the
+- **Company** – one of our customers, a hiring company. Has a time zone and locale.
+- **User** – someone at that company: `recruiter`, `interviewer` or `hiring_manager`.
+- **Candidate** – someone being hired, at a `stage`.
+- **Stage** – `phone_screen`, `technical_interview`, `final_panel`. Each has a duration and the
   panel roles it needs.
 
 | Path | What it holds |
@@ -54,4 +54,6 @@ When a candidate advances to a stage that needs an interview,
 there and arranges the time over email. Finding a slot across a panel's calendars is the slow part,
 and rescheduling is worse.
 
-That's the gap the plugin should fill, at `src/routes/candidates.js:49`.
+That gap is at `src/routes/candidates.js:49`. The plugin starts with a booking demo that doesn't
+touch this code, then shows you what building it in here would take, and helps with that if you
+ask.
